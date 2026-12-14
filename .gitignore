@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+example.db
+evidencia/
+zap-reports/
+.pytest_cache/
